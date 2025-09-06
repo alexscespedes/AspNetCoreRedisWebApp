@@ -1,0 +1,5 @@
+{
+  "appService.preDeployTask": "publish-release",
+  "appService.deploySubpath": "bin/Release/net8.0/publish",
+  "appService.defaultWebAppToDeploy": "/subscriptions/9cffff85-7220-4f97-a678-7efddc4c74e9/resourceGroups/web-grp/providers/Microsoft.Web/sites/learningapp900099"
+}
